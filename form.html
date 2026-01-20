@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Форма обратной связи</title>
+</head>
+<body>
+    <h1>Свяжитесь со мной</h1>
+    
+    <form action="mailto:andrey.blagovskiy@gmail.com" method="post" enctype="text/plain">
+        <p><b>Ваше имя:</b><br>
+        <input type="text" name="name" size="30"></p>
+        
+        <p><b>Email:</b><br>
+        <input type="email" name="email" size="30"></p>
+        
+        <p><b>Пол:</b><br>
+        <input type="radio" name="gender" value="male"> Мужской
+        <input type="radio" name="gender" value="female"> Женский</p>
+        
+        <p><b>Интересы:</b><br>
+        <input type="checkbox" name="interest" value="web"> Веб-разработка<br>
+        <input type="checkbox" name="interest" value="design"> Дизайн<br>
+        <input type="checkbox" name="interest" value="study"> Учёба<br>
+        <input type="checkbox" name="interest" value="sport"> Спорт</p>
+        
+        <p><b>Страна:</b><br>
+        <select name="country">
+            <option value="ru">Россия</option>
+            <option value="kz">Казахстан</option>
+            <option value="by">Беларусь</option>
+            <option value="other">Другая</option>
+        </select></p>
+        
+        <p><b>Сообщение:</b><br>
+        <textarea name="message" rows="5" cols="40"></textarea></p>
+        
+        <input type="submit" value="Отправить">
+        <input type="reset" value="Очистить">
+    </form>
+    
+    <p><a href="first.html" target="content">← Вернуться на главную</a></p>
+</body>
+</html>
