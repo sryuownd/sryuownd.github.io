@@ -2,51 +2,72 @@
 <html>
 <head>
     <title>Лабораторная работа 8</title>
-    <style>
-        body {
+<style>
+
+ body {
             background-image: url('fon.jpg');
             margin: 20px;
         }
-        table {
-            width: 90%;
-            border: 2px solid blue;
-        }
-        td {
-            padding: 15px;
-            border: 1px solid gray;
-            background-color: white;
-        }
-        th {
-            background-color: lightblue;
-            padding: 15px;
-        }
-        .transparent {
-            background-color: transparent;
-        }
-    </style>
+ 
+ table {
+    border-collapse: collapse; 
+    width: 100%;
+  }
+  td {
+    border: 1px solid black; 
+    padding: 20px;
+    background-color: #f0f0f0; 
+  }
+
+  .transparent-cell {
+    background-color: transparent; 
+    border: 1px solid black; 
+  }
+</style>
 </head>
 <body>
 
+<body id="top">
+
+<a href="first.html">На главную страницу</a>
+<p></p>
+<a href="links.html">В ссылки</a>
+
 <table cellspacing="0">
     <tr>
-        <th>Заголовок 1</th>
-        <th>Заголовок 2</th>
-        <th>Заголовок 3</th>
+        <th>Город</th>
+        <th>Достопримечательность </th>
+        <th>Описание</th>
+		<th>Фото</th>
     </tr>
     <tr>
-        <td><img src="picture.jpg" width="150"></td>
-        <td>Текст</td>
+        <td class="transparent-cell">Москва</td>
+		<td>Кремль</td>
+		<td class="transparent-cell">Моско́вский Кремль[2] — крепость в центре Москвы и древнейшая её часть, главный общественно-политический и историко-художественный комплекс города, официальная резиденция президента Российской Федерации, вплоть до распада СССР в декабре 1991 года была официальной резиденцией Генерального секретаря ЦК КПСС (в 1990—1991 годах — президента СССР), главы правительства СССР и парламента СССР. Одно из наиболее известных архитектурных сооружений в мире.</td>
+		<td><img src="krem.jpg" width="700"></td>
     </tr>
     <tr>
-        <td><img src="picture.jpg" width="150"></td>
-        <td>Текст</td>
+        <td>Кёльн</td>
+        <td>Кельнский собор</td>
+		<td class="transparent-cell">Кёльнский собор (нем. Kölner Dom) — римско-католический готический собор в немецком городе Кёльне. Занимает четвертое место в списке самых высоких церквей мира и внесён в список объектов Всемирного культурного наследия.
+
+Строительство главного храма Кёльнской архиепископии велось в течение нескольких столетий, в два этапа — в 1248—1531 и в 1842—1880 годах. По окончании строительства 157-метровый собор на четыре года стал самым высоким зданием мира.</td>
+		<td><img src="keln.jpg" width="700"></td>
     </tr>
     <tr>
-        <td>Текст</td>
-        <td><img src="picture.jpg" width="150"></td>
-        <td>Ячейка</td>
+        <td>Лос Анджелес</td>
+        <td>Голливуд</td>
+        <td>Голливу́д (англ. Hollywood, английское произношение: [/ˈhɒl.i.wʊd/]; holly «падуб» + wood «лес») — район Лос-Анджелеса, расположенный к северо-западу от центра города, в штате Калифорния. Традиционно Голливуд ассоциируется с американской киноиндустрией, поскольку в этом районе находится много киностудий и живут многие известные киноактёры.</td>
+		<td><img src="holl.jpg" width="700"></td>
     </tr>
+
 </table>
+
+<p></p>
+
+<div class="to-top">
+    <a href="#top">В начало страницы</a>
+</div>
 
 </body>
 </html>
